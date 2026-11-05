@@ -166,9 +166,9 @@
 			<locationURI>virtual:/virtual</locationURI>
 		</link>
 		<link>
-			<name>Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_eval.c</name>
+			<name>Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_phyflex.c</name>
 			<type>1</type>
-			<locationURI>PARENT-7-PROJECT_LOC/Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_eval.c</locationURI>
+			<locationURI>PARENT-7-PROJECT_LOC/Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_phyflex.c</locationURI>
 		</link>
 		<link>
 			<name>Middlewares/FreeRTOS/Source/cmsis_os2.c</name>

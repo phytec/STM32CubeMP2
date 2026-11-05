@@ -135,7 +135,7 @@
 					</folderInfo>
 					<fileInfo id="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.1046744999.1956380480.499128076.374067324.142357950.1973418222.1860904877.434712018" name="Readme.md" rcbsApplicability="disable" resourcePath="Doc/Readme.md" toolsToInvoke=""/>
 					<sourceEntries>
-						<entry excluding="Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_eval_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+						<entry excluding="Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_phyflex_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
@@ -266,7 +266,7 @@
 					</folderInfo>
 					<fileInfo id="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.1046744999.1956380480.499128076.374067324.142357950.1973418222.1860904877.1709095876.Doc/Readme.md" name="Readme.md" rcbsApplicability="disable" resourcePath="Doc/Readme.md" toolsToInvoke=""/>
 					<sourceEntries>
-						<entry excluding="Utilities/M33TD_NSAppCore/App/Src/display_task.c|Utilities/M33TD_NSAppCore/Common/display_utils.c|Drivers/STM32MP2xx_HAL_Driver/stm32mp2xx_hal_lvds.c|Drivers/STM32MP2xx_HAL_Driver/stm32mp2xx_hal_ltdc.c|Application/User/FREERTOS/M33TD_NSAppCore/AppDriver/display_panel_fhd.c|Application/User/FREERTOS/M33TD_NSAppCore/AppDriver/display_driver_system.c|Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_eval_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+						<entry excluding="Utilities/M33TD_NSAppCore/App/Src/display_task.c|Utilities/M33TD_NSAppCore/Common/display_utils.c|Drivers/STM32MP2xx_HAL_Driver/stm32mp2xx_hal_lvds.c|Drivers/STM32MP2xx_HAL_Driver/stm32mp2xx_hal_ltdc.c|Application/User/FREERTOS/M33TD_NSAppCore/AppDriver/display_panel_fhd.c|Application/User/FREERTOS/M33TD_NSAppCore/AppDriver/display_driver_system.c|Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_phyflex_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
@@ -405,7 +405,7 @@
 					</folderInfo>
 					<fileInfo id="com.st.stm32cube.ide.mcu.gnu.managedbuild.config.exe.debug.1046744999.1956380480.499128076.374067324.142357950.1973418222.1860904877.108682403.Doc/Readme.md" name="Readme.md" rcbsApplicability="disable" resourcePath="Doc/Readme.md" toolsToInvoke=""/>
 					<sourceEntries>
-						<entry excluding="Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_eval_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+						<entry excluding="Drivers/BSP/STM32MP235C-PHYFLEX/stm32mp235c_phyflex_lcd.c" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
 					</sourceEntries>
 				</configuration>
 			</storageModule>
